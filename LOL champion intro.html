@@ -10,28 +10,55 @@
 <body>
     <header>
         <h1>LOL champion intro</h1>
-        <p>这里通常是网站的导航栏或logo。</p>
+        <audio controls>
+            <source src="audio.wav" type="audio/wav">
+        </audio>
     </header>
-    <nav>Navigation
+    <nav>
+        <details>
+            <summary>Current champions:</summary>
+            <ol class="champion-list">
+                <li>Aatrox</li>
+                <li>Ezreal</li>
+                <li>Master Yi</li>
+            </ol>
+        </details>
     </nav>
     <div class="main-content">
         <div class="left">
             <section>
-                <h2>主要内容区域</h2>
-                <p>这是一个包含多篇文章或主要信息的区域。</p>
+                <h2>League of Legends Champion Introduction</h2>
+                <p>Now we have 3 Champions in our website</p>
 
                 <article>
-                    <h3>Aatrox</h3>
+                    <h3 class="champion-title">Aatrox</h3>
+                    <figure>
+                            <img src="aatrox.png" alt="Aatrox" class="champion-img">
+                        <figcaption>Champion's icon</figcaption>
+                    </figure>
                     <p>  Aatrox is a melee bruiser who wields a Darkin greatsword, empowering himself with blood magic and healing through his passive and abilities. His kit revolves around his Q, The Darkin Blade, which he slams down three times for damage, with the final "sweet spot" of each strike knocking enemies up. His passive, Deathbringer Stance, periodically enhances his next auto-attack with bonus damage and self-healing, reducing its cooldown when his abilities or basic attacks hit enemies. He also has Umbral Dash for mobility and an attack reset, and Bloodletting, which offers passive healing from dealt damage and an active ability to improve his self-healing. Finally, his ultimate, World Ender, enhances his movement speed, attack damage, and healing, while allowing him to move through units and fearing minions. </p>
-                    <p>文章内部可以有更多的段落、图片和列表。</p>
-                    <video controls width="30%">
+                    <video controls>
                     <source src="aatrox.mp4" type="video/mp4">
                 </article>
                 <article>
-                    <h3>Ezreal</h3>
+                    <h3 class="champion-title">Ezreal</h3>
+                    <figure>
+                        <img src="ezreal.png" alt="Ezreal" class="champion-img">
+                        <figcaption>Champion's icon</figcaption>
+                    </figure>
                     <p>Ezreal is a highly mobile AD carry who excels at poking enemies from a distance. He uses his skill shots to deal damage and can quickly reposition himself with his E, Arcane Shift. His passive, Rising Spell Force, grants him increased attack speed whenever he hits an enemy champion with a spell. Ezreal's Q, Mystic Shot, is a skill shot that deals damage and reduces the cooldown of his other abilities if it hits an enemy. His W, Essence Flux, is a bouncing projectile that can hit multiple enemies and grant him bonus attack speed. His ultimate, True Shot Barrage, is a global ability that fires a powerful beam of energy across the map, dealing damage to all enemies in its path.</p>
-                    <video controls width="30%">
+                    <video controls>
                     <source src="ezreal.mp4" type="video/mp4">
+                </article>
+                <article>
+                    <h3 class="champion-title">Master Yi</h3>
+                    <figure>
+                        <img src="master yi.png" alt="Master Yi" class="champion-img">
+                        <figcaption>Champion's icon</figcaption>
+                    </figure>
+                    <p>Master Yi is a melee champion who excels at dealing damage and quickly eliminating enemies. He relies on his basic attacks and abilities to outmaneuver opponents and secure kills. His Q, Alpha Strike, allows him to deal damage to multiple enemies and reset its cooldown if it kills a target. His W, Meditate, provides him with a powerful healing effect, making him difficult to take down. His E, Wuju Style, enhances his basic attacks with bonus true damage, while his ultimate, Highlander, grants him increased movement speed and resets his cooldowns on kills.</p>
+                    <video controls>
+                    <source src="master yi.mp4" type="video/mp4">
                 </article>
             </section> 
         </div>
@@ -46,6 +73,14 @@
                 <label for="input-password">password of this website:</label>
                 <input type="password" id="input-password" name="input-password"><br>
             </form>
+            <h3>Tell us which champion intro you like best</h3>
+            <label for="color-choice">Please select or enter your favorite champion in this page:</label>
+            <input list="colors" id="color-choice" name="color-choice">
+            <datalist id="colors">
+                <option value="Aatrox">
+                <option value="Ezreal">
+                <option value="Master Yi">
+            </datalist>
         </aside>
     </div>
     
